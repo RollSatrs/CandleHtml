@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CANDLE — Handmade Candles</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <nav class="nav-left">
+      <a href="#">HOME</a>
+      <a href="#">SHOP</a>
+      <a href="#">ABOUT</a>
+      <a href="#">FAQ</a>
+    </nav>
+    <div class="nav-logo">CANDLE</div>
+    <div class="nav-right">
+      <button class="icon-btn" aria-label="Search">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+        </svg>
+      </button>
+      <button class="icon-btn" aria-label="Account">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>
+        </svg>
+      </button>
+      <button class="icon-btn" aria-label="Cart">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <path d="M16 10a4 4 0 0 1-8 0"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO: полноэкранное фото -->
+  <section class="hero">
+
+    <!-- Фото на весь экран -->
+    <div class="hero-right">
+      <div class="photo-wrap" id="photoWrap">
+        <img src="img/image_candle.png" alt="Handmade candles" id="heroImg" />
+      </div>
+    </div>
+
+    <!-- Текст поверх, слева -->
+    <div class="hero-left">
+      <div class="hero-content">
+        <p class="eyebrow" data-anim>PURE &amp; NATURAL</p>
+        <h1 class="hero-title">
+          <span class="line" data-anim data-delay="0.1">HANDMADE</span>
+          <span class="line" data-anim data-delay="0.22">CANDLES</span>
+        </h1>
+        <p class="hero-desc" data-anim data-delay="0.38">
+          Each candle is hand-poured using 100% natural soy wax,<br>
+          premium fragrance oils and botanical extracts.<br>
+          A clean burn, lasting scent and warmth for your home.
+        </p>
+
+        <div class="hero-tags" data-anim data-delay="0.48">
+          <span>Soy Wax</span>
+          <span>Hand-Poured</span>
+          <span>Up to 60h Burn</span>
+        </div>
+
+        <a href="#" class="btn-shop" data-anim data-delay="0.58" id="shopBtn">
+          SHOP NOW
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
+        </a>
+
+        <div class="hero-stats" data-anim data-delay="0.68">
+          <div class="stat">
+            <strong>200+</strong>
+            <span>Unique scents</span>
+          </div>
+          <div class="stat-line"></div>
+          <div class="stat">
+            <strong>12K+</strong>
+            <span>Happy customers</span>
+          </div>
+          <div class="stat-line"></div>
+          <div class="stat">
+            <strong>100%</strong>
+            <span>Natural ingredients</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+
+
+  </section>
+
+  <script src="main.js"></script>
+</body>
+</html>
